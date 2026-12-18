@@ -1,0 +1,12 @@
+---
+description: Phishing email classifier — stack, commands, rules and verification gate
+globs: *
+alwaysApply: true
+---
+
+Read AGENTS.md before editing. Portfolio demo: synthetic email text, TF-IDF plus hand-crafted features, Random Forest. Not a live mail filter.
+
+- Run from the repo root with uv. The two verified commands are in AGENTS.md.
+- No test or lint suite. Done means both scripts exit 0.
+- README.md holds metrics, limitations, and the public author line. Do not add private contact details.
+- The scripts rewrite data/, results/, and Screenshots/. Do not commit those unless asked.
